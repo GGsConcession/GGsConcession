@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GG’s Concession — Snow Cones & Flavored Ice</title>
+  <meta name="description" content="Snow cones & flavored ice catering around Placerville (95682) — private events, pop-ups, and good vibes. Book with a $250 deposit." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍧</text></svg>">
+</head>
+
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav container">
+      <a class="brand" href="#top" aria-label="GG’s Concession Home">🍧 GG’s Concession</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">☰</button>
+      <ul id="nav-menu" class="nav-menu">
+        <li><a href="#about">About</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#flavors">Flavors</a></li>
+        <li><a href="#events">Pop‑Up Schedule</a></li>
+        <li><a class="btn small" href="#contact">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-bg">
+      <!-- Free stock photo from Unsplash -->
+      <img src="https://images.unsplash.com/photo-1526313199968-70e399ffe597?q=80&w=1920&auto=format&fit=crop" alt="Colorful shaved ice cups" />
+      <div class="hero-overlay"></div>
+      <div class="penguins" aria-hidden="true">
+        <span>Penguin Snacks</span><span>Flavored Ice</span><span>Snow Cones</span>
+        <span>Chill Vibes</span><span>Party Time</span><span>GG’s Concession</span>
+      </div>
+    </div>
+    <div class="container hero-content">
+      <h1 class="reveal">Snow Cones &amp; Flavored Ice<br><span class="accent">for Parties, Pop‑Ups, and Events</span></h1>
+      <p class="lead reveal">Serving within 70 miles of <strong>95682</strong>. Fun, clean, and adult‑friendly vibes — with classics kids love.</p>
+      <div class="cta reveal">
+        <a class="btn" href="#pricing">See Pricing</a>
+        <a class="btn outline" href="#contact">Book Now</a>
+      </div>
+    </div>
+  </section>
+
+  <main>
+    <section id="about" class="section container reveal">
+      <h2>About GG’s Concession</h2>
+      <p>We bring a modern shaved‑ice setup to your location — cups, spoons, napkins, ice, syrups, equipment, and friendly staff included. Private bookings are first‑come, first‑served with at least a <strong>5‑day lead</strong> (as long as the date hasn’t been booked). Our standard service area is within <strong>70 miles of 95682</strong>.</p>
+      <p>When we’re not at private events, you’ll find us popping up around town. Check the <a href="#events">Pop‑Up Schedule</a> for where we’ll be next.</p>
+    </section>
+
+    <section id="pricing" class="section alt reveal">
+      <div class="container">
+        <h2>Pricing &amp; Booking</h2>
+        <div class="pricing-grid">
+          <div class="card">
+            <h3>Base Package</h3>
+            <ul class="checklist">
+              <li>2 hours service</li>
+              <li>Up to 20 guests (unlimited servings)</li>
+              <li>10 classic flavors</li>
+              <li>All supplies + staff</li>
+            </ul>
+            <div class="price">$400</div>
+          </div>
+          <div class="card">
+            <h3>Add‑Ons</h3>
+            <ul class="checklist">
+              <li>Each additional 10 guests: <strong>$100</strong></li>
+              <li>Each additional hour: <strong>$200</strong></li>
+              <li>Custom flavors (7‑day lead): price varies</li>
+            </ul>
+            <div class="deposit">Deposit to reserve: <strong>$250</strong></div>
+          </div>
+          <div class="card calculator">
+            <h3>Instant Quote</h3>
+            <form id="quote-form" aria-label="Instant Quote Calculator">
+              <label>Guests
+                <input type="number" id="guests" min="1" step="1" value="20" required>
+              </label>
+              <label>Hours
+                <input type="number" id="hours" min="1" step="1" value="2" required>
+              </label>
+              <div class="result-line"><span>Package Subtotal:</span><span id="subtotal">$400</span></div>
+              <div class="result-line"><span>Deposit (due to book):</span><span id="deposit">$250</span></div>
+              <div class="result-line total"><span>Event Total:</span><span id="total">$400</span></div>
+              <button type="button" class="btn" id="book-btn">Start Booking</button>
+            </form>
+            <p class="tiny">Quotes are estimates. Final details confirmed via email.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="flavors" class="section container reveal">
+      <h2>Classic Flavors</h2>
+      <p>We keep the ten most‑loved classics on hand. Want something special? Request any flavor with a <strong>7‑day lead</strong> — pricing depends on rarity and availability.</p>
+      <div class="tags">
+        <span>Blue Raspberry</span><span>Cherry</span><span>Grape</span><span>Watermelon</span><span>Strawberry</span><span>Lemon‑Lime</span><span>Tiger’s Blood</span><span>Pineapple</span><span>Mango</span><span>Cotton Candy</span>
+      </div>
+    </section>
+
+    <section id="events" class="section alt reveal">
+      <div class="container">
+        <h2>Pop‑Up Schedule</h2>
+        <p>Find us when we’re not at private events. This list is updated regularly — check back often!</p>
+        <div id="events-list" class="events-list" role="list" aria-live="polite">
+          <div class="loading">Loading upcoming events…</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section container reveal">
+      <h2>Book Your Date</h2>
+      <p>Ready to reserve? A <strong>$250 deposit</strong> saves your date. Send us the basics and we’ll confirm availability (first‑come, first‑served, 5‑day lead).</p>
+
+      <form id="contact-form" class="contact-form" onsubmit="return mailtoSubmit(event)">
+        <div class="two-col">
+          <label>Your Name
+            <input type="text" name="name" required>
+          </label>
+          <label>Email
+            <input type="email" name="email" required>
+          </label>
+        </div>
+        <div class="two-col">
+          <label>Event Date
+            <input type="date" name="date" required>
+          </label>
+          <label>Event Location (City / ZIP)
+            <input type="text" name="location" required>
+          </label>
+        </div>
+        <div class="two-col">
+          <label>Guests
+            <input type="number" name="guests" min="1" step="1" required>
+          </label>
+          <label>Hours
+            <input type="number" name="hours" min="1" step="1" value="2" required>
+          </label>
+        </div>
+        <label>Notes (custom flavors, access, timing, etc.)
+          <textarea name="notes" rows="4" placeholder="Tell us anything helpful…"></textarea>
+        </label>
+        <button class="btn" type="submit">Email ggsconcession@gmail.com</button>
+        <p class="tiny">Submitting opens your email app with all details pre‑filled.</p>
+      </form>
+
+      <div class="contact-cards">
+        <a class="card link" href="mailto:ggsconcession@gmail.com?subject=Booking%20Inquiry%20-%20GG%E2%80%99s%20Concession">📧 Email Us</a>
+        <a class="card link" href="#events">📍 See Pop‑Ups</a>
+        <a class="card link" href="#pricing">💸 Pricing</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> GG’s Concession · Snow Cones & Flavored Ice · Serving within 70 miles of 95682</p>
+      <p class="tiny">Stock photos via Unsplash/Pexels (free to use). Replace images anytime in <code>index.html</code>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
